@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <rect width="800" height="534" fill="#1f3d2b"/>
+  <rect y="400" width="800" height="134" fill="#2f6b3f"/>
+  <g stroke="#3f8a52" stroke-width="6" stroke-linecap="round">
+    <path d="M60 440v-30M90 450v-40M130 440v-28M680 445v-35M720 440v-30M750 450v-38"/>
+  </g>
+  <g transform="translate(400 300)">
+    <rect x="-130" y="-60" width="260" height="90" rx="30" fill="#f2b705"/>
+    <rect x="-90" y="-95" width="180" height="45" rx="18" fill="#ffd54a"/>
+    <circle cx="-85" cy="50" r="38" fill="#222"/><circle cx="85" cy="50" r="38" fill="#222"/>
+    <circle cx="-85" cy="50" r="16" fill="#888"/><circle cx="85" cy="50" r="16" fill="#888"/>
+    <circle cx="125" cy="-25" r="10" fill="#fff6c2"/>
+  </g>
+  <text x="400" y="130" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="96" font-weight="700" fill="#ffffff">Yarbo</text>
+  <text x="400" y="180" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="28" fill="#cfe8d5">Garden robot</text>
+</svg>
