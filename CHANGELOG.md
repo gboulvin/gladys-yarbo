@@ -13,5 +13,16 @@ the notes of the version's GitHub Release.
 ### Added
 
 - First version of the Yarbo integration, created from the Gladys JavaScript template.
+- Yarbo cloud client, one Gladys device per robot (battery, state, headlight, return to charge).
+- Scene triggers `robot_state_changed` and `robot_battery_low`, scene actions `return_to_charge`, `set_headlight` and `refresh_robots`, and the `robots_status` dashboard widget.
+- Manifest texts and documentation in English, French, German and Spanish; new cover image.
+
+### Changed
+
+- Checked the SDK: `@gladysassistant/integration-sdk` is already at its latest version (0.16.1).
+
+### Removed
+
+- The template demo devices, the Open-Meteo weather example and their manifest entries, tests and documentation.
 
 [Unreleased]: https://github.com/gboulvin/gladys-yarbo/commits/main

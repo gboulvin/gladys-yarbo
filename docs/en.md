@@ -1,20 +1,26 @@
 # Yarbo
 
-Robot de jardin multifonction
+Control and monitor your Yarbo multifunction garden robot from Gladys (cloud access).
 
 ## Installation
 
-1. In Gladys, open **Integrations**, then the external integrations store.
-2. Search for **Yarbo** and click **Install**.
-3. Wait for the container to start: the integration shows up in the list.
+In Gladys, open **Integrations**, then the external integrations store, search for **Yarbo** and click **Install**.
 
 ## Configuration
 
-Open the **Configuration** tab of the integration and fill in the requested fields. Each field is explained on the screen. Save: the integration connects and shows its status.
+Open the **Configuration** tab and enter the email and password of your Yarbo app account, the address of the cloud API, and the refresh interval. Use **Test the connection** to check them.
 
-## Usage
+> Yarbo publishes no official API. The cloud endpoints used by this integration come from community work and are not verified: if the connection fails, check the API address and the integration logs.
 
-The devices found by the integration show up in Gladys. You can add them to your dashboards and use them in your scenes.
+## Devices
+
+Each robot of the account becomes a device (identified by its serial number) with the battery level, the state (working, charging, idle, error), a headlight switch and a return-to-charge button.
+
+## Scenes and dashboards
+
+- **Triggers**: _Robot state changed_ and _Robot battery low_ (below 20 %).
+- **Actions**: _Send the robot back to charge_, _Switch the robot headlight_, _Refresh the robots_.
+- **Widget** _Yarbo robots_: battery, state and a return-to-charge button for each robot.
 
 ## Help
 

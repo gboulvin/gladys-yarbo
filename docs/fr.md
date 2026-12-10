@@ -1,21 +1,27 @@
 # Yarbo
 
-Intégration Yarbo pour Gladys Assistant.
+Pilotez et suivez votre robot de jardin multifonction Yarbo depuis Gladys (accès cloud).
 
 ## Installation
 
-1. Dans Gladys, ouvrez **Intégrations**, puis le store des intégrations externes.
-2. Cherchez **Yarbo** et cliquez sur **Installer**.
-3. Attendez que le conteneur démarre : l'intégration apparaît dans la liste.
+Dans Gladys, ouvrez **Intégrations**, puis le store des intégrations externes, cherchez **Yarbo** et cliquez sur **Installer**.
 
 ## Configuration
 
-Ouvrez l'onglet **Configuration** de l'intégration et remplissez les champs demandés. Chaque champ est expliqué directement à l'écran. Enregistrez : l'intégration se connecte et affiche son état.
+Ouvrez l'onglet **Configuration** et saisissez l'e-mail et le mot de passe du compte de l'application Yarbo, l'adresse de l'API cloud et l'intervalle de rafraîchissement. **Tester la connexion** permet de les vérifier.
 
-## Utilisation
+> Yarbo ne publie pas d'API officielle. Les points d'accès cloud utilisés viennent de travaux communautaires et ne sont pas vérifiés : en cas d'échec, vérifiez l'adresse de l'API et les logs de l'intégration.
 
-Les appareils trouvés par l'intégration apparaissent dans Gladys. Vous pouvez les ajouter à vos tableaux de bord et les utiliser dans vos scènes.
+## Appareils
+
+Chaque robot du compte devient un appareil (identifié par son numéro de série) avec le niveau de batterie, l'état (au travail, en charge, au repos, erreur), un interrupteur de phare et un bouton de retour à la charge.
+
+## Scènes et tableaux de bord
+
+- **Déclencheurs** : _État du robot modifié_ et _Batterie du robot faible_ (sous 20 %).
+- **Actions** : _Renvoyer le robot à la charge_, _Allumer ou éteindre le phare du robot_, _Rafraîchir les robots_.
+- **Widget** _Robots Yarbo_ : batterie, état et bouton de retour à la charge pour chaque robot.
 
 ## Aide
 
-Une question ou un problème ? Posez-la sur le [forum de la communauté Gladys](https://community.gladysassistant.com) ou ouvrez une issue sur le [dépôt GitHub](https://github.com/gboulvin/gladys-yarbo/issues).
+Une question ou un problème ? Demandez sur le [forum de la communauté Gladys](https://community.gladysassistant.com) ou ouvrez un ticket sur le [dépôt GitHub](https://github.com/gboulvin/gladys-yarbo/issues).
